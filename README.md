@@ -1,9 +1,7 @@
 # Server Backup
 
-left off in 2025 jan 19, revived now, changelog due
+refactor and modernization of SF-Sudio's ServerBackup, no new features only a pretty source code
 
-# Features
-todo
 # Disclaimer
 
 Get the original plugin here: 
